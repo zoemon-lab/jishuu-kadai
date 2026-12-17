@@ -1,0 +1,27 @@
+{
+  "name": "ジシュウカダイ｜自習課題の受け渡し（どのクラス・何を・回収）",
+  "short_name": "ジシュウカダイ",
+  "description": "依頼（休む先生）：日付・何時間目・クラス・教科・課題（教科書○ページ、プリント、ワーク）・プリントの置き場所と枚数・終わった人は何をするか・回収のしかた（列ごと・番号順・教卓に）・どこへ届けるか・連絡（気になる生徒・注意）。監督の先生名（ジ",
+  "id": "/jishuu-kadai/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#65a30d",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
